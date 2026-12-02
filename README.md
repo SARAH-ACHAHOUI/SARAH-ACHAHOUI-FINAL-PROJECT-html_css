@@ -2,9 +2,9 @@
 Here's the README.md content you can copy directly:
 
 markdown
-# #MTSKTICH — Votre voix. Vos droits. Notre engagement.
+# #MASAKTACH — Votre voix. Vos droits. Notre engagement.
 
-> **"MTSKTICH"** (مْتْسْكْتِيش) signifie **"Ne reste pas silencieuse"** en darija marocaine.
+> **"MASAKTACH"** (ماساكتاش) signifie **"Ne reste pas silencieuse"** en darija marocaine.
 
 ---
 
@@ -23,7 +23,7 @@ markdown
 
 ## À propos du projet
 
-**#MTSKTICH** est un prototype de plateforme web dédiée aux **droits des femmes**, à la **responsabilité** et à la **justice** au Maroc. Le site vise à accompagner les femmes qui ont déposé plainte ou qui souhaitent entamer une démarche juridique, en leur offrant un espace d'information, d'orientation et de suivi transparent.
+**#MASAKTACH** est un prototype de plateforme web dédiée aux **droits des femmes**, à la **responsabilité** et à la **justice** au Maroc. Le site vise à accompagner les femmes qui ont déposé plainte ou qui souhaitent entamer une démarche juridique, en leur offrant un espace d'information, d'orientation et de suivi transparent.
 
 > **Note** : Ce projet est un **prototype** avec des **données fictives**, réalisé dans un cadre pédagogique / de sensibilisation.
 
@@ -45,7 +45,7 @@ Déposer plainte est une démarche difficile et courageuse. Pourtant, une fois l
 
 ## La solution proposée
 
-**#MTSKTICH** propose un accompagnement humain, transparent et sans jugement, articulé autour de plusieurs axes :
+**#MASAKTACH** propose un accompagnement humain, transparent et sans jugement, articulé autour de plusieurs axes :
 
 ### 1. Comprendre ses droits
 Des repères accessibles pour mettre des mots sur sa situation et mieux s'orienter dans le système juridique.
@@ -163,4 +163,4 @@ Notre conviction
 Pour que chaque voix soit entendue,
 et que chaque démarche ait une suite.
 
->© 2026 #MTSKTICH · Projet SARAH ACHAHOUI
+>© 2026 #MASAKTACH · Projet SARAH ACHAHOUI
